@@ -15,8 +15,7 @@ div
 {
    display: inline-block;
    margin: 10px;
-   border-width: 3px;
-   border-color: black;
+   border: 3px black solid;
    background-color: yellow;
    color: black;
 }
